@@ -1,19 +1,19 @@
-<h1 align="center">Ryan Rodrigues</h1>           
+<h1 align="center">Ryan Rodrigues</h1>
 
-<p align="center">    
-  Software Engineer • Backend Development • Enterprise Software                              
-</p>                         
-        
-<p align="center">              
-  Building reliable backend systems, data-processing platforms and software for real-world business problems.                       
+<p align="center">
+  Software Engineer • TypeScript (Node.js / NestJS) • C#/.NET • SaaS &amp; ETL Architecture
 </p>
-          
+
+<p align="center">
+  Building scalable multi-tenant SaaS platforms, financial engines, reliable backend systems and data-processing pipelines.
+</p>
+
 <p align="center">
   <a href="https://www.linkedin.com/in/ryanrodrigues77/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" />
   </a>
   <a href="mailto:ryanodachi77@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" />
   </a>
 </p>
 
@@ -21,28 +21,47 @@
 
 ## About me
 
-I'm a Software Engineer focused on backend development, enterprise software, system integration and data processing.
+I'm a Software Engineer with almost 4 years of experience across the TypeScript/JavaScript ecosystem, currently focused on backend and full-stack engineering with Node.js (NestJS), React, Next.js and PostgreSQL, including Row-Level Security (RLS).
 
-I work primarily with C#/.NET and PostgreSQL, developing and evolving corporate applications, integrations, data-migration tools and automation platforms. I also have experience modernizing legacy VB6 systems and investigating production issues involving data integrity, synchronization and operational reliability.
+My current work involves multi-tenant SaaS architecture, critical financial modules such as bank reconciliation and accounts payable/receivable, OIDC authentication, RBAC, fail-closed data isolation and asynchronous queues. I also bring strong complementary experience with C#/.NET Core for corporate APIs, modernizing legacy VB6 systems and building high-performance ETL pipelines.
 
-Currently studying Software Engineering and continuously deepening my knowledge of backend architecture, system design and distributed systems.
+I'm studying Software Engineering at UNINTER while continuously deepening my knowledge of software architecture, distributed systems and production reliability.
 
 ---
 
 ## Focus areas
 
-* Backend Engineering
-* Enterprise Software
-* REST APIs and System Integration
-* ETL and Data Processing
-* PostgreSQL and Relational Databases
-* Legacy System Modernization
-* Production Troubleshooting
-* System Design
+* Multi-tenant SaaS Architecture
+* Backend &amp; Full Stack Engineering (TypeScript / Node.js / NestJS)
+* Financial Domain &amp; Bank Reconciliation Engines
+* ETL Pipelines &amp; Multi-format Data Ingestion (OFX, CSV, XLSX, PDF)
+* Security &amp; Data Isolation (OIDC, RBAC, PostgreSQL RLS)
+* REST APIs &amp; System Integration
+* C#/.NET Core &amp; Legacy System Modernization
+* Observability &amp; Production Troubleshooting
 
 ---
 
 ## Featured projects
+
+### Multi-tenant SaaS Ecosystem &amp; Financial Import Engine
+
+> Production architecture • Private system
+
+**Stack:** TypeScript, NestJS, Next.js, PostgreSQL (RLS), Redis, OIDC, Docker
+
+**Highlights**
+
+* Three-layer architecture: Identity Provider SSO/OIDC with `private_key_jwt` ES256 and PKCE, an administrative ERP and a vertical SaaS platform
+* Financial engine with batch settlement, multicategory allocation and both 1:1 and N:1 bank reconciliation
+* Multi-format ingestion pipeline for OFX, CSV, XLSX and PDF
+* Mathematical balance validation for imported financial data
+* Tenant isolation with PostgreSQL RLS
+* Automated test suite covering 200+ critical financial routes
+
+This project uses proprietary architecture and data and is not publicly available.
+
+---
 
 ### ETL Pipeline Architecture Demo
 
@@ -92,48 +111,40 @@ The project explores how a central server can manage releases, distribute signed
 
 ## Professional experience
 
-I currently work on corporate web and desktop systems used in production by multiple companies.
+**Current:** Building a multi-tenant SaaS platform and financial domain on TypeScript/Node.js (NestJS), React/Next.js, PostgreSQL (RLS), Redis, Docker, Nginx and Grafana.
 
-My work includes:
+**Previous — Duesoft Sistemas:** Modernized the official ERP API in C#/ASP.NET Core for 600+ clients, developed web applications with TypeScript/JavaScript and mobile applications with Flutter, and delivered integrations with iFood, Tray, Mercos and ListaMais. I also worked on VB6 → .NET migration ETL pipelines and SQL Server, PostgreSQL and Firebird optimization.
 
-* Backend development with C#/.NET and ASP.NET Core
-* REST APIs and integration between platforms
-* Data migration and transformation between relational databases
-* PostgreSQL, SQL Server and Firebird queries and routines
-* Production issue investigation and correction
-* Integration of legacy VB6 applications with modern .NET services
-* Automation and software distribution tooling
-
-Previously, I worked with frontend development using React, TypeScript, WordPress and web integrations.
+**Previous — The Social Mídia:** Worked as a Front-End Engineer with TypeScript, React, JavaScript, HTML5 and CSS3, REST integrations and payment gateways.
 
 ---
 
 ## Technologies
 
-### Backend
+### Primary Stack (TypeScript &amp; Web)
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,nestjs" />
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,react,nextjs,tailwind,html,css" />
 </p>
 
-### Databases
+### Complementary Backend &amp; Mobile
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,flutter" />
+</p>
+
+### Databases &amp; Caching
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,redis,mysql,sqlite" />
 </p>
 
 Additional experience: SQL Server and Firebird.
 
-### Infrastructure and tools
+### Infrastructure &amp; Observability
 
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,linux,git,github" />
-</p>
-
-### Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind" />
+  <img src="https://skillicons.dev/icons?i=docker,nginx,grafana,linux,git,github" />
 </p>
 
 ---
